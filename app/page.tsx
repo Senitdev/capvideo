@@ -8,7 +8,7 @@ export default function Home() {
 
   // Liens vers tes Releases GitHub (à remplacer par tes vrais liens)
   const downloadLinks = {
-    windows: 'https://github.com/ton-pseudo/capturevideo/releases/download/v1.0.0/capturevideo.msi',
+    windows: 'https://github.com/Senitdev/capturevideo_exe/releases/tag/v01.00',
     mac: '#', // À ajouter quand ton .dmg sera prêt
   };
 
