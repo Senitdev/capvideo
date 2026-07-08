@@ -112,7 +112,7 @@ export default function Home() {
 
       {/* --- FOOTER --- */}
       <footer className="text-center py-12 text-xs text-[#8A8A93] border-t border-gray-900/50 mt-12">
-        <p>Projet autonome distribué gratuitement • Propulsé par Go, Kotlin Multiplatform & Next.js</p>
+        <p>Projet autonome distribué gratuitement • Propulsé par Go, Kotlin Multiplatform :Ecrire au developpeur : groupsesysteme[add]gmail.com</p>
       </footer>
 
     </div>
